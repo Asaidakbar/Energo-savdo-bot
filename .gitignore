@@ -1,0 +1,71 @@
+# Chrome CDP profile
+.chrome-profile/
+
+# Billing exports (Excel files)
+data/exports/
+data/debug/
+*.xlsx
+
+# Telegram bot password store
+data/bot_password.txt
+data/het_bot.lock
+data/*.json
+
+# Local website deps / secrets (if present)
+sayt/node_modules/
+sayt/dist/
+sayt/.env
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checking & linting
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db

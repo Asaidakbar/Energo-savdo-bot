@@ -1,0 +1,5 @@
+python-dotenv>=1.0.0
+playwright>=1.49
+pywinauto>=0.6.8
+openpyxl>=3.1.0
+python-telegram-bot>=21.0
