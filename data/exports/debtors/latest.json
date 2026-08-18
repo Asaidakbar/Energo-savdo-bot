@@ -1,0 +1,11 @@
+{
+  "run_id": "2026-07-28_114612",
+  "run_dir": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612",
+  "finished_at": "2026-07-28T11:47:25",
+  "billing_periods": {
+    "legal": "Июль 2026",
+    "household": "Июль 2026"
+  },
+  "districts_ok": 12,
+  "districts_failed": 0
+}

@@ -2,9 +2,9 @@
 .chrome-profile/
 
 # Billing exports (Excel files)
-data/exports/
-data/debug/
-*.xlsx
+# data/exports/
+# data/debug/
+# *.xlsx
 
 # Telegram bot password store
 data/bot_password.txt

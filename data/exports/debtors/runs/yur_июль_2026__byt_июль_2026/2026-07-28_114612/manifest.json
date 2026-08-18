@@ -1,0 +1,171 @@
+{
+  "started_at": "2026-07-28T11:46:12",
+  "finished_at": "2026-07-28T11:47:25",
+  "run_id": "2026-07-28_114612",
+  "debtors_url": "https://het.xdevs.uz/accounting-settlement-lc/debtors",
+  "billing_periods": {
+    "legal": "Июль 2026",
+    "household": "Июль 2026"
+  },
+  "districts_total": 12,
+  "districts_ok": 12,
+  "districts_failed": 0,
+  "results": [
+    {
+      "district": {
+        "code": "26262",
+        "name": "UCHTEPA TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26262_UCHTEPA_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26262_UCHTEPA_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 2391,
+      "error": null,
+      "duration_sec": 5.66
+    },
+    {
+      "district": {
+        "code": "26264",
+        "name": "BEKTEMIR TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26264_BEKTEMIR_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26264_BEKTEMIR_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 740,
+      "error": null,
+      "duration_sec": 4.66
+    },
+    {
+      "district": {
+        "code": "26266",
+        "name": "YUNUSOBOD TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26266_YUNUSOBOD_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26266_YUNUSOBOD_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 3052,
+      "error": null,
+      "duration_sec": 5.89
+    },
+    {
+      "district": {
+        "code": "26269",
+        "name": "MIRZO ULUGBEK TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26269_MIRZO_ULUGBEK_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26269_MIRZO_ULUGBEK_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 3189,
+      "error": null,
+      "duration_sec": 6.34
+    },
+    {
+      "district": {
+        "code": "26273",
+        "name": "MIROBOD TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26273_MIROBOD_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26273_MIROBOD_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 2342,
+      "error": null,
+      "duration_sec": 5.88
+    },
+    {
+      "district": {
+        "code": "26277",
+        "name": "SHAYHONTOHUR TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26277_SHAYHONTOHUR_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26277_SHAYHONTOHUR_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 2533,
+      "error": null,
+      "duration_sec": 7.53
+    },
+    {
+      "district": {
+        "code": "26280",
+        "name": "OLMAZOR TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26280_OLMAZOR_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26280_OLMAZOR_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 2777,
+      "error": null,
+      "duration_sec": 5.92
+    },
+    {
+      "district": {
+        "code": "26283",
+        "name": "SERGELI TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26283_SERGELI_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26283_SERGELI_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 2074,
+      "error": null,
+      "duration_sec": 5.23
+    },
+    {
+      "district": {
+        "code": "26287",
+        "name": "YAKKASAROY TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26287_YAKKASAROY_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26287_YAKKASAROY_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 2150,
+      "error": null,
+      "duration_sec": 5.5
+    },
+    {
+      "district": {
+        "code": "26290",
+        "name": "YASHNOBOD TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26290_YASHNOBOD_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26290_YASHNOBOD_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 2561,
+      "error": null,
+      "duration_sec": 5.91
+    },
+    {
+      "district": {
+        "code": "26292",
+        "name": "YANGI HAYOT TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26292_YANGI_HAYOT_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26292_YANGI_HAYOT_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 1348,
+      "error": null,
+      "duration_sec": 5.17
+    },
+    {
+      "district": {
+        "code": "26294",
+        "name": "CHILONZOR TET"
+      },
+      "status": "ok",
+      "source_file": "C:\\Users\\user\\AppData\\Local\\Temp\\het_exports\\staging\\debtor-excel.xlsx",
+      "run_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\runs\\yur_июль_2026__byt_июль_2026\\2026-07-28_114612\\districts\\26294_CHILONZOR_TET\\spisok_dolzhnikov.xlsx",
+      "archive_copy": "C:\\Users\\user\\Desktop\\Cursor\\data\\exports\\debtors\\by-district\\26294_CHILONZOR_TET\\2026-07-28\\spisok_dolzhnikov.xlsx",
+      "records_total": 3394,
+      "error": null,
+      "duration_sec": 5.53
+    }
+  ]
+}

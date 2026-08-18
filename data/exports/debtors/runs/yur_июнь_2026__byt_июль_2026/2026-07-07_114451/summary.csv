@@ -1,0 +1,2 @@
+code,name,status,records_total,duration_sec,run_copy,archive_copy,error
+26264,BEKTEMIR TET,ok,771,1.78,data\exports\debtors\runs\yur_июнь_2026__byt_июль_2026\2026-07-07_114451\districts\26264_BEKTEMIR_TET\spisok_dolzhnikov.xlsx,data\exports\debtors\by-district\26264_BEKTEMIR_TET\2026-07-07\spisok_dolzhnikov.xlsx,

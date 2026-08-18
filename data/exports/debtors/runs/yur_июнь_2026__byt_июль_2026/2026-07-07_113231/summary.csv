@@ -1,0 +1,13 @@
+code,name,status,records_total,duration_sec,run_copy,archive_copy,error
+26262,UCHTEPA TET,error,,7.39,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26264,BEKTEMIR TET,error,,6.28,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26266,YUNUSOBOD TET,error,,3.81,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26269,MIRZO ULUGBEK TET,error,,3.78,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26273,MIROBOD TET,error,,3.76,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26277,SHAYHONTOHUR TET,error,,3.75,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26280,OLMAZOR TET,error,,7.08,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26283,SERGELI TET,error,,7.08,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26287,YAKKASAROY TET,error,,7.06,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26290,YASHNOBOD TET,error,,3.78,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26292,YANGI HAYOT TET,error,,3.75,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+26294,CHILONZOR TET,error,,3.75,,,Page.wait_for_function() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
